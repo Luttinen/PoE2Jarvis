@@ -1,0 +1,6 @@
+openai
+pillow
+mss
+keyboard
+pyttsx3
+SpeechRecognition
